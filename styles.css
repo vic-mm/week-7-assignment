@@ -1,0 +1,10 @@
+#wh{
+    text-align: center;
+    outline-style: solid;
+    outline-width: 3px;
+    outline-color: red;
+     margin-left: auto;
+    margin-right: auto;
+    padding: 3px;
+}
+
